@@ -110,6 +110,20 @@ keeps reading the MQTT Bridge; nothing has to be changed. To read the units dire
 scripts stay as they are; the bridge is not needed for the adapter any more. The states that only the bridge fills
 (averaged readings, `diagnostics`, `neuracell`, `info.bridge`) are removed at that change.
 
+## Floor plan with live airflow in your visualisation
+
+[![Ambientika web app: the air moving through your own floor plan](https://app.ambientika.it/static/mk/webapp-hero-en-v195.jpg)](https://app.ambientika.it/demo?lang=en)
+
+The free [Ambientika web app](https://app.ambientika.it) shows the units on your own floor plan, with the air moving between them in the rhythm of heat recovery, and the NeuraCell-X cockpit for radon and dew point. It signs in with the same Ambientika account. The view can stand in an ioBroker visualisation as a tile:
+
+1. In the web app open **Settings → As a tile in your smart home** and create the link. The link shows the view without sign-in and is view only: nothing can be operated through it. Whoever knows the link sees the view, so use it on your own dashboard only; you can make a new link or switch it off at any time.
+2. In vis or vis-2 add an **iFrame** widget and enter the link as its source, for example
+   `https://app.ambientika.it/e/YOUR-LINK?show=plan`.
+
+`?show=plan` shows the floor plan only, `?show=nc` NeuraCell-X only; without it the tile shows both. Add `&lang=de` (or `en`, `it`, `fr`, …) to set the language.
+
+No units yet? Try the [demo](https://app.ambientika.it/demo?lang=en), or watch the air move through your own floor plan in the [ventilation planner](https://app.ambientika.it/planer?lang=en) – both without sign-up.
+
 ## Troubleshooting
 
 - **"did not accept e-mail address and password"** in the log: the data differ from those of the Ambientika app.
