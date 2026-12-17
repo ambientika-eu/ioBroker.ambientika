@@ -17,6 +17,8 @@ Developed and maintained by **Südwind GmbH** (SUEDWIND S.R.L.), Eppan/Appiano, 
 Sign in with the e-mail address and the password of your Ambientika app. The adapter finds all units of the
 account, shows their values and lets you control them from ioBroker. Nothing else has to be installed.
 
+Short guides in other languages: [DE](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/de/README.md) · [IT](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/it/README.md) · [FR](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/fr/README.md) · [ES](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/es/README.md) · [NL](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/nl/README.md) · [PL](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/pl/README.md) · [PT](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/pt/README.md) · [SV](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/sv/README.md) · [DA](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/da/README.md) · [CS](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/cs/README.md) · [SL](https://github.com/ambientika-eu/ioBroker.ambientika/blob/main/docs/sl/README.md)
+
 ## Supported devices
 
 All Ambientika units that are set up in the **Ambientika app** (for example SMART and OFFICE). The adapter uses the
@@ -101,6 +103,10 @@ per unit, `info.bridge` and the NeuraCell-X® status below `ambientika.0.neurace
 (host, port, user, password, TLS), the topic prefix of the bridge and its discovery prefix.
 
 The state ids are the same for both connection types.
+
+### Without the cloud
+
+For power users who want to be independent of our servers: run the [Ambientika Local App](https://github.com/ambientika-eu/ambientika-local-app) in its local mode with `HA_DISCOVERY_PROFILE=addon` on your MQTT broker, and choose the connection type **Ambientika MQTT Bridge** in the adapter. The units then talk directly to your home server. The states below `ambientika.0.neuracell` stay empty in this mode.
 
 ### Updating from 1.x
 
